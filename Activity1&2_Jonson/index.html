@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Activity 1: Web Architecture & Semantic HTML5 </title>
+    <!-- For External CSS-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--Internal CSS-->
+    <style>
+        article {
+            background-color: #EEF5FC;
+            padding: 20px;
+            margin-bottom: 10px;
+            border-left: 5px solid #0056B3;
+        }
+        form input,select{
+            width: 100%;
+            margin-top: 20px;
+            padding: 5px;
+        }
+        section {
+            background-color: #fff;
+            margin: 0 500px;
+            padding: 20px;
+            font-size: 20px;
+            border-radius: 5px;
+        }
+        section h3 {
+            padding-bottom: 15px;
+        }
+  
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="text-align: center; font-size: 40px;">Web Architecture & Semantic HTML5</h1>
+            <nav>
+                <a href="#architecture"> Architecture </a> |
+                <a href="#multimedia"> Multimedia </a> |
+                <a href="#form-section"> Form-section </a>
+            </nav>
+        </h1>
+    </header>
+    <hr>
+
+    <!-- Section 1 -->
+    <section>
+        <h2> 1. Web Architecture Concepts </h2>
+
+        <!-- Article 1-->
+        <article> 
+            <h3>Client-Server Model</h3>
+            <p> <strong> The Client </strong> (your bowser) sends a request, and the Server returns the web page response.</p>
+        </article>
+
+        <!-- Article 2-->
+        <article> 
+            <h3>DNS (Domain Name System)</h3>
+            <p> Translates human-friendly domain names (like example.com) into numeric IP address.</p>
+        </article>
+
+        <!-- Article 3-->
+        <article> 
+            <h3>HTTP vs. HTTPS</h3>
+            <p> <strong> HTTP </strong> sends data in plain text, while <strong> HTTPS </strong> encrypts data securely using SSL/TLS.</p>
+        </article>
+    </section>
+    <hr>
+
+    <!-- Section 2 -->
+    <section>
+        <h2> 2. HTML5 Multimedia </h2>
+
+        <h3> Audio Tag: </h3>
+        <audio controls> 
+            <source src="https://www.w3schools.com/html/horse.mp3">
+        </audio>
+
+        <h3> Video Tag: </h3>
+        <video controls> 
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4">
+        </video>
+    </section>
+    <hr>
+
+    <!-- Section 3 -->
+    <section>
+        <h2> 3. HTML5 Form & Validation </h2>
+        
+        <form>
+            <label> Full name (Required): </label><br>
+            <input type="text" required><br>
+
+            <br>
+            <label> Email Address (Native Validation): </label><br>
+            <input type="email" required><br>
+            
+            <br>
+            <label> Which protocol uses encryption? </label> <br>
+            <select>  
+                <option value=""> --Select an Option--</option>
+            </select> <br>
+
+            <br>
+            <button style="background-color: rgb(7, 181, 7); color: white; font-size: 20px; border: none; padding: 15px;"> Submit Form </button>
+        </form>
+        
+    </section>
+    
+</body>
+</html>
